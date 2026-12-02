@@ -38,11 +38,19 @@ Après correction, la balise `name="robots"` a été supprimée - absence vérif
 
 ## Sitemap
 
+**Avant correction**
+
 Sitemap absent à l’adresse `/sitemap.xml` avant correction
 
 La capture Chrome affiche `HTTP ERROR 404` pour `http://10.111.88.58:8080/sitemap.xml`
 
 ![Capture Chrome de l’erreur HTTP 404 sur le sitemap](sitemap-avant-404.png)
+
+**Après correction**
+
+- [Sitemap XML](../sitemap.xml) créé à la racine - ses six URL correspondent exactement aux adresses canoniques des pages, dont celle ajoutée dans `bouquets.html`
+- `robots.txt` conserve `Disallow:` vide et déclare `Sitemap: https://fleurs-roussel.fr/sitemap.xml`
+- Vérification XML OK - les six pages sont listées dans le [sitemap local](http://10.111.88.58:8080/sitemap.xml)
 
 ## Affichage avec JavaScript désactivé
 
