@@ -280,6 +280,16 @@ Vérification après enregistrement dans `index.html` - une seule occurrence de 
 
 ## [Mentions légales](mentions-avant.html)
 
+**Avant correction**
+
+- Deux `h1` - « Fleurs Roussel » dans l’en-tête et « Mentions légales » dans le contenu principal
+- Adresse canonique absente
+
+**Après correction**
+
+- « Fleurs Roussel » passe en `span` avec son lien et ses classes d’origine - « Mentions légales » est l’unique `h1` - « Éditeur », « Hébergeur », « Données personnelles » et « Crédits » restent en `h2`
+- Adresse canonique vérifiée dans le `head` - `https://fleurs-roussel.fr/mentions-legales`
+
 | Catégorie | Avant | Après |
 | --- | ---: | ---: |
 | Performance | 100 |  |
