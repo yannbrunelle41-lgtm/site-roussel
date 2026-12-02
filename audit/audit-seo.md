@@ -224,6 +224,19 @@ Vérification après enregistrement dans `index.html` - une seule occurrence de 
 
 ## [Ateliers](ateliers-avant.html)
 
+**Avant correction**
+
+- Deux `h1` - « Fleurs Roussel » dans l’en-tête et « Ateliers » dans le contenu principal
+- Adresse canonique absente
+- Le rapport Lighthouse attribue le blocage de l’exploration à `robots.txt`
+
+**Après correction**
+
+- « Fleurs Roussel » est dans un `span` avec le lien et les classes d’origine - « Ateliers » est l’unique `h1` et « En pratique » et « Réserver » restent en `h2`
+- Adresse canonique ajoutée dans le `head` - `https://fleurs-roussel.fr/ateliers`
+- Structure, titre SEO, méta-description, texte alternatif de l’illustration et lien téléphonique vérifiés dans `ateliers.html`
+- Le blocage dans `robots.txt` a été levé pour tout le site - vérification Lighthouse prévue lors des mesures finales
+
 | Catégorie | Avant | Après |
 | --- | ---: | ---: |
 | Performance | 100 |  |
