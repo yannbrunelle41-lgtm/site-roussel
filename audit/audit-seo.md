@@ -258,6 +258,20 @@ Vérification après enregistrement dans `index.html` - une seule occurrence de 
 
 ## [Contact](contact-avant.html)
 
+**Avant correction**
+
+- Deux `h1` - « Fleurs Roussel » dans l’en-tête et « Contact » dans le contenu principal
+- Dans « Nous joindre » - `02 54 78 12 30` avec `tel:+33254781230` - numéro différent de celui du pied de page
+- Adresse canonique absente
+
+**Après correction**
+
+- « Fleurs Roussel » passe en `span` avec son lien et ses classes d’origine - « Contact » est l’unique `h1` - « La boutique », « Horaires » et « Nous joindre » restent en `h2`
+- Adresse canonique dans le `head` - `<link rel="canonical" href="https://fleurs-roussel.fr/contact">` - titre SEO et méta-description conservés
+- Dans « Nous joindre » et dans le pied de page - `02 54 00 00 00` et `tel:+33254000000` - même valeur que le champ `"telephone": "+33254000000"` du JSON-LD dans `index.html`
+- Les autres liens téléphoniques du site utilisent aussi `tel:+33254000000` - l’adresse et les horaires de Contact concordent avec le pied de page et les données structurées de l’accueil
+- Comparaison avec le PDF de Madame Roussel en attente - document source introuvable parmi les fichiers accessibles
+
 | Catégorie | Avant | Après |
 | --- | ---: | ---: |
 | Performance | 100 |  |
