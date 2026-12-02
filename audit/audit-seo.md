@@ -216,6 +216,19 @@ Vérification après enregistrement dans `index.html` - une seule occurrence de 
 
 ## [Livraison](livraison-avant.html)
 
+**Avant correction**
+
+- Deux `h1` - « Fleurs Roussel » et « Livraison » - les trois titres de section étaient en `h4`
+- Le lien vers `/contact` sous « Une autre commune ? » portait le libellé « cliquez ici »
+- Adresse canonique absente
+
+**Après correction**
+
+- « Fleurs Roussel » passe en `span` avec son lien et ses classes d’origine - « Livraison » est l’unique `h1` - « Zones et tarifs », « Délais » et « Une autre commune ? » passent en `h2` avec leurs classes d’origine
+- La phrase sous « Une autre commune ? » invite à contacter la boutique pour vérifier si elle livre dans la commune - le lien « contactez la boutique » pointe vers `/contact`
+- Adresse canonique ajoutée dans le `head` - `https://fleurs-roussel.fr/livraison`
+- Hiérarchie des titres, destination du lien, titre SEO et méta-description vérifiés dans `livraison.html`
+
 | Catégorie | Avant | Après |
 | --- | ---: | ---: |
 | Performance | 100 |  |
