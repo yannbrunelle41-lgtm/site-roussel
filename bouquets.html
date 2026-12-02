@@ -17,7 +17,7 @@
     <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4 md:px-8">
       <a href="/" class="flex items-center gap-2">
         <img src="images/logo-roussel.svg" alt="" class="size-10" width="40" height="40">
-        <h1 class="font-titre text-2xl font-bold text-bordeaux">Fleurs Roussel</h1>
+        <span class="font-titre text-2xl font-bold text-bordeaux">Fleurs Roussel</span>
       </a>
       <nav aria-label="Menu principal" class="order-last w-full md:order-none md:w-auto">
         <ul class="flex justify-between gap-6 text-sm font-medium md:justify-start">
@@ -41,11 +41,187 @@
         <p class="mt-4 max-w-2xl text-encre/80">
           Tous nos bouquets sont composés à la main, le jour de la livraison, avec des fleurs de saison.
         </p>
-        <fieldset class="mt-8">
+        <fieldset id="filtres" class="mt-8" hidden>
           <legend class="mb-2 font-semibold">Filtrer par occasion</legend>
-            <div id="filtres" class="flex flex-wrap gap-2"></div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-occasion="toutes" aria-pressed="true"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Toutes</button>
+            <button type="button" data-occasion="anniversaire" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Anniversaire</button>
+            <button type="button" data-occasion="amour" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Amour</button>
+            <button type="button" data-occasion="merci" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Merci</button>
+            <button type="button" data-occasion="plaisir" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Pour le plaisir</button>
+            <button type="button" data-occasion="mariage" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Mariage</button>
+            <button type="button" data-occasion="naissance" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Naissance</button>
+            <button type="button" data-occasion="fete-des-meres" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Fête des mères</button>
+            <button type="button" data-occasion="deuil" aria-pressed="false"
+                    class="rounded-full border-2 border-framboise px-4 py-1 text-sm font-semibold text-framboise aria-pressed:bg-framboise aria-pressed:text-white">Deuil</button>
+          </div>
         </fieldset>
-        <ul id="liste-bouquets" class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3"></ul>
+        <ul id="liste-bouquets" class="mt-8 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="plaisir merci">
+            <img src="images/bouquets/bouquet-du-marche.svg" alt="Fleurs orange, jaunes et blanches avec des brins violets dans un pot clair" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Bouquet du marché</h2>
+              <p class="mt-2 text-sm text-encre/80">Renoncules, marguerites et lavande dans une composition qui change chaque semaine selon les fleurs disponibles chez les producteurs.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">35,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=bouquet-du-marche" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Bouquet du marché</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="amour anniversaire">
+            <img src="images/bouquets/roses-anciennes.svg" alt="Roses rose pâle et framboise dans un pot clair" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Roses anciennes</h2>
+              <p class="mt-2 text-sm text-encre/80">Des roses anciennes parfumées en camaïeu framboise, cultivées par un rosiériste de Touraine.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">45,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=roses-anciennes" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Roses anciennes</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="plaisir">
+            <img src="images/bouquets/champetre.svg" alt="Fleurs blanches et jaunes avec des brins violets et du feuillage vert" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Champêtre</h2>
+              <p class="mt-2 text-sm text-encre/80">Fleurs des champs, lavande et feuillages dans une composition qui évoque les bords de Loire.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">39,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=champetre" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Champêtre</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="fete-des-meres anniversaire">
+            <img src="images/bouquets/douceur-de-maman.svg" alt="Fleurs roses et jaunes avec des brins mauves dans un pot vert" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Douceur de maman</h2>
+              <p class="mt-2 text-sm text-encre/80">Pour la fête des mères, une composition de pivoines roses quand la saison le permet, ou de renoncules roses.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">42,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=douceur-de-maman" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Douceur de maman</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="mariage">
+            <img src="images/bouquets/blanc-pur.svg" alt="Fleurs blanches aux cœurs jaunes et feuillage vert sur fond vert pâle" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Blanc pur</h2>
+              <p class="mt-2 text-sm text-encre/80">Roses blanches, lisianthus et eucalyptus dans une composition sans lys.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">49,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=blanc-pur" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Blanc pur</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="merci">
+            <img src="images/bouquets/le-petit-mot.svg" alt="Fleurs jaunes et blanches avec un brin clair dans un pot clair" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Le petit mot</h2>
+              <p class="mt-2 text-sm text-encre/80">Un petit bouquet rond pour dire merci, au prix le plus doux de la boutique.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">22,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=le-petit-mot" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Le petit mot</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="plaisir anniversaire">
+            <img src="images/bouquets/soleil-d-automne.svg" alt="Fleurs rouges, orange, jaunes et blanches dans un pot vert" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Soleil d'automne</h2>
+              <p class="mt-2 text-sm text-encre/80">De septembre à novembre, une composition de tournesols, de chrysanthèmes orangés et de branches de baies.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">36,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=soleil-d-automne" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Soleil d'automne</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="deuil">
+            <img src="images/bouquets/hommage.svg" alt="Fleurs blanches et feuillage vert sur fond vert pâle" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Hommage</h2>
+              <p class="mt-2 text-sm text-encre/80">Une gerbe blanche et verte pour les obsèques, livrable directement au funérarium de Blois.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">65,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=hommage" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Hommage</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="naissance">
+            <img src="images/bouquets/bienvenue-bebe.svg" alt="Fleurs roses et blanches avec des brins bleu pâle dans un pot clair" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Bienvenue bébé</h2>
+              <p class="mt-2 text-sm text-encre/80">Des roses et de la gypsophile dans des tons pastel pour une naissance. La livraison à la maternité est possible avec l’accord du service.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">38,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=bienvenue-bebe" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Bienvenue bébé</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="anniversaire amour">
+            <img src="images/bouquets/pivoine-poudree.svg" alt="Fleurs rondes dans plusieurs tons de rose dans un pot clair" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Pivoine poudrée</h2>
+              <p class="mt-2 text-sm text-encre/80">Pivoines roses, eucalyptus et gypsophile dans une composition disponible uniquement en mai et en juin.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">48,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=pivoine-poudree" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Pivoine poudrée</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="merci plaisir">
+            <img src="images/bouquets/orchidee-blanche.svg" alt="Fleurs blanches et rose pâle avec deux fleurs framboise dans un pot vert" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Orchidée blanche</h2>
+              <p class="mt-2 text-sm text-encre/80">Une orchidée blanche dans un cache-pot en zinc. Elle tient plusieurs semaines avec un arrosage hebdomadaire.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">32,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=orchidee-blanche" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Orchidée blanche</span>
+                </a>
+              </div>
+            </div>
+          </li>
+          <li class="overflow-hidden rounded-2xl bg-creme shadow-sm" data-occasions="amour">
+            <img src="images/bouquets/coup-de-coeur.svg" alt="Fleurs rondes rouges, framboise et bordeaux dans un pot clair" class="aspect-4/3 w-full object-cover" width="480" height="360">
+            <div class="p-6">
+              <h2 class="font-titre text-xl font-bold">Coup de cœur</h2>
+              <p class="mt-2 text-sm text-encre/80">Une grande composition de roses rouges et d’anémones pour la Saint-Valentin.</p>
+              <div class="mt-6 flex items-center justify-between">
+                <p class="text-lg font-semibold text-bordeaux">55,00&nbsp;€</p>
+                <a href="https://boutique.fleurs-roussel.fr/?bouquet=coup-de-coeur" class="font-semibold text-framboise underline-offset-4 hover:underline">
+                  Commander<span class="sr-only"> le bouquet Coup de cœur</span>
+                </a>
+              </div>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 

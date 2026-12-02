@@ -46,12 +46,23 @@ La capture Chrome affiche `HTTP ERROR 404` pour `http://10.111.88.58:8080/sitema
 
 ## Affichage avec JavaScript désactivé
 
+**Avant correction**
+
 - **Accueil, Livraison, Ateliers, Contact et Mentions légales** - aucun changement visible constaté après rechargement avec JavaScript désactivé
 - **Bouquets** - les 12 fiches disparaissent avec leurs images, leurs noms, leurs prix et leurs liens « Commander » - les boutons de filtre disparaissent aussi, tandis que le libellé « Filtrer par occasion » reste visible avec le titre, le texte d’introduction, la navigation et le pied de page
 
 Le catalogue et ses filtres dépendent de JavaScript pour s’afficher - le script `js/catalogue.js` remplit les zones de filtres et de fiches laissées vides dans `bouquets.html`
 
 ![Page Bouquets après rechargement avec JavaScript désactivé](bouquets-sans-javascript.png)
+
+**Après correction - Bouquets**
+
+- **Sans JavaScript** - les 12 fiches figurent dans le HTML servi et restent visibles après rechargement dans Chrome - les filtres sont masqués
+- **Avec JavaScript** - les huit filtres par occasion ont été vérifiés dans Chrome - « Toutes » réaffiche les 12 fiches sans doublon
+- **Titres et liens** - « Nos bouquets » est l’unique `h1` - chaque fiche a un `h2` et le libellé accessible de chaque lien de commande inclut le nom du bouquet
+- **Descriptions et textes alternatifs** - les 12 descriptions ont été vérifiées à partir des notes de Madame Roussel et les 12 textes alternatifs ont été comparés aux illustrations - les textes sont intégrés aux fiches dans `bouquets.html`
+
+[Prompt et tableau de vérification des 12 fiches](../prompts/descriptions.md)
 
 ## Titres et méta-descriptions
 
