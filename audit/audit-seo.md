@@ -173,7 +173,19 @@ Balises vérifiées dans `mentions-legales.html` aux lignes 6 et 7
 <meta name="description" content="Consultez les mentions légales du site de Fleurs Roussel, fleuriste à Blois, pour connaître les informations relatives à sa publication.">
 ```
 
-Scores Lighthouse sur 100 - mode ordinateur
+## Corrections de la page d’accueil
+
+| Point vérifié | Avant correction | Après correction |
+| --- | --- | --- |
+| Hiérarchie des titres | Trois `h1` dont le nom de la boutique et « Les bouquets de la semaine » | Un seul `h1` - « Des fleurs de saison, composées à la main » - le nom dans l’en-tête est un `span` avec les mêmes classes - « Les bouquets de la semaine » est un `h2` et les trois noms de bouquets restent en `h3` |
+| Adresse canonique | `https://preprod.fleurs-roussel.fr/` | `https://fleurs-roussel.fr/` - domaine public indiqué dans le README |
+| Texte alternatif du visuel principal | Attribut `alt` absent sur `images/accueil.jpg` | `alt="Illustration de fleurs multicolores dans un pot vert"` |
+| Lien vers Livraison | « en savoir plus » | « Voir les conditions de livraison » |
+| Lien vers Ateliers | « cliquez ici » | « Voir les ateliers floraux » |
+| Open Graph | Balises absentes | Titre, description, type, langue, image et texte alternatif renseignés - `og:url` reprend l’adresse canonique |
+| Données structurées | Bloc JSON-LD absent | Bloc `Florist` ajouté avec le nom, l’adresse, le téléphone, les horaires, l’URL et le visuel |
+
+Vérification après enregistrement dans `index.html` - une seule occurrence de `<h1`
 
 ## [Accueil](accueil-avant.html)
 

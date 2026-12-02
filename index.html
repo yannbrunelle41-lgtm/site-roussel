@@ -5,7 +5,33 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fleurs Roussel - Fleuriste à Blois</title>
   <meta name="description" content="Fleurs Roussel, fleuriste à Blois, vous propose des bouquets pour vos occasions, la livraison de fleurs à Blois et des ateliers floraux le samedi.">
-  <link rel="canonical" href="https://preprod.fleurs-roussel.fr/">
+  <link rel="canonical" href="https://fleurs-roussel.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Fleurs Roussel - Fleuriste à Blois">
+  <meta property="og:description" content="Fleurs Roussel, fleuriste à Blois, vous propose des bouquets pour vos occasions, la livraison de fleurs à Blois et des ateliers floraux le samedi.">
+  <meta property="og:url" content="https://fleurs-roussel.fr/">
+  <meta property="og:image" content="https://fleurs-roussel.fr/images/accueil.jpg">
+  <meta property="og:image:alt" content="Illustration de fleurs multicolores dans un pot vert">
+  <meta property="og:locale" content="fr_FR">
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Florist",
+      "name": "Fleurs Roussel",
+      "url": "https://fleurs-roussel.fr/",
+      "image": "https://fleurs-roussel.fr/images/accueil.jpg",
+      "telephone": "+33254000000",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "12 rue du Commerce",
+        "postalCode": "41000",
+        "addressLocality": "Blois",
+        "addressCountry": "FR"
+      },
+      "openingHours": "Tu-Sa 09:30-19:00"
+    }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,7 +44,7 @@
     <div class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-4 md:px-8">
       <a href="/" class="flex items-center gap-2">
         <img src="images/logo-roussel.svg" alt="" class="size-10" width="40" height="40">
-        <h1 class="font-titre text-2xl font-bold text-bordeaux">Fleurs Roussel</h1>
+        <span class="font-titre text-2xl font-bold text-bordeaux">Fleurs Roussel</span>
       </a>
       <nav aria-label="Menu principal" class="order-last w-full md:order-none md:w-auto">
         <ul class="flex justify-between gap-6 text-sm font-medium md:justify-start">
@@ -51,13 +77,13 @@
             <a href="/bouquets" class="rounded-full bg-framboise px-6 py-3 text-center font-semibold text-white transition-colors hover:bg-bordeaux focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-framboise">Voir les bouquets</a>
           </div>
         </div>
-        <img src="images/accueil.jpg" class="w-full rounded-3xl">
+        <img src="images/accueil.jpg" alt="Illustration de fleurs multicolores dans un pot vert" class="w-full rounded-3xl">
       </div>
     </section>
 
     <section class="py-16 md:py-24">
       <div class="mx-auto max-w-6xl px-4 md:px-8">
-        <h1 class="font-titre text-3xl font-bold md:text-4xl">Les bouquets de la semaine</h1>
+        <h2 class="font-titre text-3xl font-bold md:text-4xl">Les bouquets de la semaine</h2>
         <p class="mt-4 max-w-2xl text-encre/80">
           Trois compositions renouvelées chaque lundi. Livraison possible le jour même à Blois.
         </p>
@@ -121,7 +147,7 @@
               <img src="images/icone-livraison.svg" alt="" class="size-8" width="32" height="32">
             </div>
             <h3 class="mt-4 font-titre text-xl font-bold">Livrées le jour même</h3>
-            <p class="mt-2 text-encre/80">Pour toute commande passée avant midi, dans Blois et ses environs. Voir <a href="/livraison" class="font-semibold text-bordeaux underline underline-offset-4 hover:text-framboise focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">en savoir plus</a>.</p>
+            <p class="mt-2 text-encre/80">Pour toute commande passée avant midi, dans Blois et ses environs. <a href="/livraison" class="font-semibold text-bordeaux underline underline-offset-4 hover:text-framboise focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-framboise">Voir les conditions de livraison</a>.</p>
           </li>
           <li>
             <div class="mx-auto flex size-16 items-center justify-center rounded-full bg-white">
@@ -144,7 +170,7 @@
             Un samedi par mois, Madame Roussel partage ses gestes de fleuriste.
             Vous repartez avec votre composition.
           </p>
-          <p class="mt-8">Pour réserver une place, <a href="/ateliers" class="font-semibold underline underline-offset-4">cliquez ici</a>.</p>
+          <p class="mt-8"><a href="/ateliers" class="font-semibold underline underline-offset-4">Voir les ateliers floraux</a>.</p>
         </div>
       </div>
     </section>
