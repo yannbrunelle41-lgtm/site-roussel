@@ -2,28 +2,39 @@
 
 ## Constats à traiter en premier - priorité haute
 
-### Tout le site - exploration bloquée
+### Tout le site - blocage de l’exploration levé dans robots.txt
 
-Le fichier `robots.txt` demande à tous les robots de ne pas explorer le site
+Avant correction, le fichier `robots.txt` demandait à tous les robots de ne pas explorer le site
 
-Preuve relevée dans `robots.txt` aux lignes 2 et 3
+Preuve avant correction relevée dans `robots.txt` aux lignes 2 et 3
 
 ```text
 User-agent: *
 Disallow: /
 ```
 
-### Accueil - exclusion des résultats de recherche
+Après correction, la directive `Disallow:` est vide - `robots.txt` ne bloque plus l’exploration du site
 
-La page d’accueil contient une directive `noindex` qui demande aux moteurs de recherche de l’exclure de leurs résultats et une directive `nofollow` qui leur demande de ne pas suivre ses liens
+Preuve après correction vérifiée dans `robots.txt` aux lignes 2 et 3
 
-Si le robot ne peut pas explorer l’accueil, il ne peut pas lire cette balise
+```text
+User-agent: *
+Disallow:
+```
 
-Preuve relevée dans `index.html` à la ligne 8
+### Accueil - balise robots supprimée
+
+Avant correction, la page d’accueil contenait une directive `noindex` qui demandait aux moteurs de recherche de l’exclure de leurs résultats et une directive `nofollow` qui leur demandait de ne pas suivre ses liens
+
+Avant correction de `robots.txt`, le blocage de l’exploration empêchait les robots de lire cette balise
+
+Preuve avant correction relevée dans `index.html` à la ligne 8
 
 ```html
 <meta name="robots" content="noindex, nofollow">
 ```
+
+Après correction, la balise `name="robots"` a été supprimée - absence vérifiée dans le code source de `index.html`
 
 ## Sitemap
 
@@ -46,6 +57,8 @@ Le catalogue et ses filtres dépendent de JavaScript pour s’afficher - le scri
 
 ### Accueil
 
+**Avant correction**
+
 - **Titre** - « Accueil » indique le rôle de la page sans préciser le nom de la boutique, son activité de fleuriste ou sa ville
 - **Méta-description** - elle cite Fleurs Roussel sans préciser son activité de fleuriste ni sa localisation à Blois - elle renseigne donc peu une personne qui recherche « Fleuriste Blois »
 
@@ -56,13 +69,36 @@ Balises relevées dans `index.html` aux lignes 6 et 7
 <meta name="description" content="Bienvenue sur le site de Fleurs Roussel.">
 ```
 
+**Après correction**
+
+- **Titre** - il précise le nom de la boutique, son activité et sa ville
+- **Méta-description** - elle présente les bouquets pour différentes occasions, la livraison de fleurs à Blois et les ateliers floraux du samedi
+
+Balises vérifiées dans `index.html` aux lignes 6 et 7
+
+```html
+<title>Fleurs Roussel - Fleuriste à Blois</title>
+<meta name="description" content="Fleurs Roussel, fleuriste à Blois, vous propose des bouquets pour vos occasions, la livraison de fleurs à Blois et des ateliers floraux le samedi.">
+```
+
 ### Bouquets
+
+**Avant correction**
 
 Balises relevées dans `bouquets.html` aux lignes 6 et 7
 
 ```html
 <title>Fleurs Roussel</title>
 <meta name="description" content="Bienvenue sur le site de Fleurs Roussel.">
+```
+
+**Après correction**
+
+Balises fournies pour `bouquets.html` - enregistrement dans le fichier à vérifier
+
+```html
+<title>Bouquets de fleurs à Blois - Fleurs Roussel</title>
+<meta name="description" content="Découvrez les bouquets de Fleurs Roussel à Blois et trouvez des fleurs pour un anniversaire, une naissance, un mariage ou la fête des mères.">
 ```
 
 Scores Lighthouse sur 100 - mode ordinateur
