@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="titre">
+  <title id="titre">Bouquet multicolore dans un pot vert</title>
+  <defs>
+    <linearGradient id="fond" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#f8eae8"/>
+      <stop offset="1" stop-color="#f6e3e3"/>
+    </linearGradient>
+    <g id="rose">
+      <circle r="40" fill="currentColor"/>
+      <path d="M-29 0a29 29 0 0 1 58 0M-6-17a18 18 0 0 1 12 34M7-5a9 9 0 0 1-14 10" fill="none" stroke="#741e3a" stroke-opacity=".72" stroke-width="3.6" stroke-linecap="round"/>
+    </g>
+    <g id="fleur">
+      <path d="M-10-31C5-65 35-49 27-19 62-18 62 17 26 19 34 52 6 65-10 33-38 53-61 30-32 0-60-23-40-51-10-31Z" fill="currentColor"/>
+    </g>
+    <g id="epis" fill="#a081c4">
+      <path d="M0-28v75" fill="none" stroke="#58765f" stroke-width="4" stroke-linecap="round"/>
+      <ellipse cx="-7" cy="-45" rx="6.7" ry="10"/>
+      <ellipse cx="-7" cy="-34" rx="6.7" ry="10"/>
+      <ellipse cx="-7" cy="-23" rx="6.7" ry="10"/>
+      <ellipse cx="-7" cy="-12" rx="6.7" ry="10"/>
+      <ellipse cx="-7" cy="-1" rx="6.7" ry="10"/>
+      <ellipse cx="-7" cy="10" rx="6.7" ry="10"/>
+      <ellipse cx="6.5" cy="-40" rx="6.7" ry="10"/>
+      <ellipse cx="6.5" cy="-29" rx="6.7" ry="10"/>
+      <ellipse cx="6.5" cy="-18" rx="6.7" ry="10"/>
+      <ellipse cx="6.5" cy="-7" rx="6.7" ry="10"/>
+      <ellipse cx="6.5" cy="4" rx="6.7" ry="10"/>
+      <ellipse cx="6.5" cy="15" rx="6.7" ry="10"/>
+    </g>
+  </defs>
+  <rect width="800" height="800" fill="url(#fond)"/>
+  <circle cx="400" cy="360" r="280" fill="#faf6ee"/>
+  <path d="M113 727H687" stroke="#e9cdd0" stroke-width="13" stroke-linecap="round"/>
+  <g fill="none" stroke="#58765f" stroke-width="5.5" stroke-linecap="round">
+    <path d="M384 498Q260 438 194 368M393 498Q269 404 207 277M398 498Q324 382 288 242M400 498Q375 380 365 259M402 498Q432 351 443 203M405 498Q470 389 506 269M412 498Q516 408 579 283M418 498Q564 426 638 346"/>
+  </g>
+  <g fill="#58765f">
+    <path d="M298 450Q326 435 340 466Q313 481 298 450ZM302 410Q312 372 343 382Q334 426 302 410ZM379 384Q393 354 421 369Q406 397 379 384ZM410 386Q440 371 453 401Q425 416 410 386ZM447 428Q464 399 490 413Q474 443 447 428ZM519 440Q525 410 558 416Q552 446 519 440Z"/>
+  </g>
+  <use href="#rose" x="207" y="277" color="#b7375c"/>
+  <use href="#rose" x="443" y="203" color="#e994ab"/>
+  <use href="#rose" x="638" y="346" color="#b7375c"/>
+  <use href="#epis" x="288" y="260"/>
+  <use href="#epis" x="579" y="299"/>
+  <use href="#fleur" transform="translate(194 368) rotate(90)" color="#e77d62"/>
+  <use href="#fleur" x="365" y="259" color="#fffdfb"/>
+  <use href="#fleur" x="506" y="269" color="#edba43"/>
+  <circle cx="194" cy="368" r="14.5" fill="#edba43"/>
+  <circle cx="365" cy="259" r="14.5" fill="#edba43"/>
+  <circle cx="506" cy="269" r="14.5" fill="#e77d62"/>
+  <path d="M308 516H492L467 693Q400 727 333 693Z" fill="#56735b"/>
+  <rect x="296" y="493" width="208" height="30" rx="11" fill="#8fa990"/>
+</svg>
