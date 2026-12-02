@@ -94,11 +94,83 @@ Balises relevées dans `bouquets.html` aux lignes 6 et 7
 
 **Après correction**
 
-Balises fournies pour `bouquets.html` - enregistrement dans le fichier à vérifier
+Balises vérifiées dans `bouquets.html` aux lignes 6 et 7
 
 ```html
 <title>Bouquets de fleurs à Blois - Fleurs Roussel</title>
 <meta name="description" content="Découvrez les bouquets de Fleurs Roussel à Blois et trouvez des fleurs pour un anniversaire, une naissance, un mariage ou la fête des mères.">
+```
+
+### Ateliers
+
+**Avant correction**
+
+```html
+<title>Fleurs Roussel</title>
+<meta name="description" content="Bienvenue sur le site de Fleurs Roussel.">
+```
+
+**Après correction**
+
+Balises vérifiées dans `ateliers.html` aux lignes 6 et 7
+
+```html
+<title>Ateliers floraux à Blois - Fleurs Roussel</title>
+<meta name="description" content="Découvrez les ateliers floraux de Fleurs Roussel à Blois. Retrouvez les ateliers du samedi pour apprendre à composer avec des fleurs.">
+```
+
+### Livraison
+
+**Avant correction**
+
+```html
+<title>Fleurs Roussel</title>
+<meta name="description" content="Bienvenue sur le site de Fleurs Roussel.">
+```
+
+**Après correction**
+
+Balises vérifiées dans `livraison.html` aux lignes 6 et 7
+
+```html
+<title>Livraison de fleurs à Blois - Fleurs Roussel</title>
+<meta name="description" content="Fleurs Roussel propose la livraison de fleurs à Blois. Découvrez les informations pour faire livrer un bouquet pour un anniversaire ou une autre occasion.">
+```
+
+### Contact
+
+**Avant correction**
+
+```html
+<title>Contact</title>
+<meta name="description" content="Bienvenue sur le site de Fleurs Roussel.">
+```
+
+**Après correction**
+
+Balises vérifiées dans `contact.html` aux lignes 6 et 7
+
+```html
+<title>Contact - Fleurs Roussel, fleuriste à Blois</title>
+<meta name="description" content="Retrouvez l’adresse et le numéro de téléphone de Fleurs Roussel, votre fleuriste à Blois, pour nous contacter ou venir en boutique.">
+```
+
+### Mentions légales
+
+**Avant correction**
+
+```html
+<title>Mentions légales</title>
+<meta name="description" content="Bienvenue sur le site de Fleurs Roussel.">
+```
+
+**Après correction**
+
+Balises vérifiées dans `mentions-legales.html` aux lignes 6 et 7
+
+```html
+<title>Mentions légales - Fleurs Roussel</title>
+<meta name="description" content="Consultez les mentions légales du site de Fleurs Roussel, fleuriste à Blois, pour connaître les informations relatives à sa publication.">
 ```
 
 Scores Lighthouse sur 100 - mode ordinateur
